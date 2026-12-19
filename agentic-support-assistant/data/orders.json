@@ -1,0 +1,5 @@
+{
+ "1001": {"status":"Shipped","eta":"2 days","items":["Wireless Mouse"]},
+ "1002": {"status":"Delivered","eta":"-","items":["Phone Case","Screen Guard"]},
+ "1003": {"status":"Processing","eta":"5 days","items":["Laptop Stand"]}
+}

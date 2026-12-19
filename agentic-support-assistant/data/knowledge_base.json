@@ -1,0 +1,12 @@
+[
+ {"id":"kb1","title":"Return policy","text":"You can return any product within 30 days of delivery for a full refund. The item must be unused and in its original packaging. Start a return from the My Orders page and print the prepaid return label."},
+ {"id":"kb2","title":"Refund timeline","text":"Refunds are processed within 5 to 7 business days after we receive the returned item. The money goes back to the original payment method. Bank processing may add 2 extra days."},
+ {"id":"kb3","title":"Shipping options","text":"Standard shipping takes 4 to 6 business days and is free for orders above 50 dollars. Express shipping takes 1 to 2 business days and costs 12 dollars. International shipping takes 10 to 15 business days."},
+ {"id":"kb4","title":"Order tracking","text":"After your order ships you receive an email with a tracking number. Open the My Orders page and click Track Order to see live delivery status. Tracking updates can take 24 hours to appear."},
+ {"id":"kb5","title":"Reset password","text":"To reset your password click Forgot Password on the login page, enter your registered email and open the reset link we send. The link expires in 30 minutes. Check the spam folder if the email does not arrive."},
+ {"id":"kb6","title":"Payment methods","text":"We accept credit cards, debit cards, UPI, net banking and wallet payments. Cash on delivery is available for orders under 500 dollars in selected cities."},
+ {"id":"kb7","title":"Cancel an order","text":"An order can be cancelled free of charge before it ships. Go to My Orders, choose the order and click Cancel Order. Once shipped, you must wait for delivery and use the return process."},
+ {"id":"kb8","title":"Warranty","text":"All electronic products carry a one year manufacturer warranty covering defects. Physical damage and water damage are not covered. Contact support with your order number to claim warranty service."},
+ {"id":"kb9","title":"Delete account","text":"You can delete your account from Settings, then Privacy, then Delete Account. Deletion is permanent and removes your order history after 30 days."},
+ {"id":"kb10","title":"Damaged item","text":"If your item arrives damaged or defective, report it within 7 days with photos. We will send a free replacement or issue a full refund, whichever you prefer."}
+]
